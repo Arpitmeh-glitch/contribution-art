@@ -13,3 +13,4 @@
 2026-05-28 activity 1
 2026-05-30 activity 1
 2026-05-31 activity 1
+2026-05-31 activity 2
